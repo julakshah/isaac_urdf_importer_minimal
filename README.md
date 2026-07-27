@@ -1,0 +1,1 @@
+# isaac_urdf_importer_minimal
