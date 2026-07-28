@@ -1,0 +1,7 @@
+Process 16294: /home/<username>/isaacsim/kit/python/bin/python3 /home/<username>/isaac_urdf_importer_minimal/demo_main.py
+Python v3.12.13 (/home/<username>/isaacsim/kit/python/bin/python3)
+
+Thread 16294 (idle): "MainThread"
+    build_item (/home/<username>/isaacsim/extscache/omni.kit.menu.core-1.2.0+f9bf0dda/omni/kit/menu/core/core.py:591)
+    update (/home/<username>/isaacsim/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py:748)
+    <module> (/home/<username>/isaac_urdf_importer_minimal/demo_main.py:141)
